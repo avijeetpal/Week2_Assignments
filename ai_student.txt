@@ -1,0 +1,7 @@
+Name	Marks	Grade
+---------------------
+Avijeet	82	A
+Aditya	85	A
+Abhit	75	B
+Vansh	77	B
+Rohan	65	C
